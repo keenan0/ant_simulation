@@ -1,0 +1,26 @@
+﻿  C:freeglut.dll
+  C:glew32.dll
+  C:glew32s.dll
+  3 File(s) copied
+  C:glfw3.dll
+  C:glfw3dll.dll
+  C:glfw3_mt.dll
+  3 File(s) copied
+  C:SOIL.dll
+  1 File(s) copied
+  main_6_instanced_rendering.cpp
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(67,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(74,12): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(74,31): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(111,39): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(441,39): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(474,11): warning C4305: '-=': truncation from 'double' to 'float'
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(477,11): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(510,13): warning C4244: '=': conversion from 'GLint' to 'float', possible loss of data
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(511,14): warning C4244: '=': conversion from 'GLint' to 'float', possible loss of data
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(884,31): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\tumbr\source\repos\proiect_grafica\proiect_grafica\main_6_instanced_rendering.cpp(884,21): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  proiect_grafica.vcxproj -> C:\Users\tumbr\source\repos\proiect_grafica\x64\Debug\proiect_grafica.exe
+  0 File(s) copied
+  0 File(s) copied
+  0 File(s) copied
